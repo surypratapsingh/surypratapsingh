@@ -79,7 +79,7 @@ BCA @ CCS University · BS in Data Science @ IIT Madras · Bulandshahr, UP 🇮�
 
 - **NTSE** Stage 1 qualifier · Class 10: ~99%
 - Hackathon team lead and presenter
-- Video editor and content creator: [YouTube](https://www.youtube.com/@Surya_Pratap_Singh_1) · [Instagram @thesurya_project](https://www.instagram.com/thesurya_project/)
+- Video editor and content creator: [YouTube](https://www.youtube.com/@Surya_Pratap_Singh_1)
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=surypratapsingh&hide_border=true&theme=dark" alt="GitHub streak" />
